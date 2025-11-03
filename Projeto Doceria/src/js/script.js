@@ -3,9 +3,10 @@
 //DECLARANDO UM ARRAY DE IMAGENS
 
 let imagens=[
-    'src/assets/imgCar1.jpg',
-    'src/assets/imgCar2.jpg',
-    'src/assets/imgCar3.jpg',
+    'src/assets/Bolo.jpg',
+    'src/assets/Bolinhos.jpg',
+    'src/assets/Docinhos.jpg',
+    'src/assets/Enfeites.jpg',
 ];
 //DECLARANDO AS VARAIVEIS
 let i =0;

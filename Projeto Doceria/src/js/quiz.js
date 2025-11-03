@@ -9,10 +9,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const reiniciarBotao = document.getElementById('inicio-btn');
 
     const questions = [
-        "Qual o tipo de serviço que você procura?",
-        "Descreva brevemente suas necessidades:",
-        "Qual o seu prazo ideal?",
-        "Qual o seu orçamento estimado?",
+        "Qual o tipo doce?",
+        "Deseja com enfeite ou sem enfeite:",
+        "Qual seria o seu pedido?",
+        "Qual o seu prazo de entrega?",
         "Como podemos entrar em contato com você (e-mail ou telefone)?",
     ];
 
